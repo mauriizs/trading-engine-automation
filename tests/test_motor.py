@@ -28,3 +28,10 @@ def test_operacion_rechazo_por_volatilidad():
     # Resultado esperado: RECHAZADO
     resultado = evaluar_operacion(precio = 78000, volumen = 150, volatilidad = 0.85)
     assert resultado == "RECHAZADO (ALTO RIESGO)"
+
+def test_operacion_esperar():
+    # Caso por defecto: No se cumplen condiciones de compra ni de rechazo. 
+
+    # Resultado esperado: ESPERAR
+    resultado = evaluar_operacion(precio = 90000, volumen = 50, volatilidad = 0.5)
+    assert resultado == "ESPERAR"
