@@ -2,14 +2,14 @@
 # │
 # ├── .github/
 # │   └── workflows/
-# │       └── pipeline.yml        <-- (Lo vamos a crear en el próximo paso para GitHub Actions)
+# │       └── pipeline.yml        <-- (GitHub Actions)
 # │
 # ├── src/
-# │   ├── __init__.py             <-- (Archivo vacío, sirve para que Python lea la carpeta)
-# │   └── motor_trading.py        <-- (Acá va el código principal)
+# │   ├── __init__.py             <-- (Archivo vacío)
+# │   └── motor_trading.py        <-- (Código principal)
 # │
 # ├── tests/
 # │   ├── __init__.py             <-- (Archivo vacío)
-# │   └── test_motor.py           <-- (Acá van los tests automatizados)
+# │   └── test_motor.py           <-- (Tests automatizados)
 # │
-# └── requirements.txt            <-- (Las dependencias del proyecto)
+# └── requirements.txt            <-- (Dependencias del proyecto)
